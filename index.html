@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rishabh Jaiswal | Resume</title>
+
+    <style>
+
+        /* ===== BODY ===== */
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(to right, #eef2f7, #f8fafc);
+            color: #1f2937;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background: linear-gradient(135deg, #0a192f, #112240);
+            color: white;
+            padding: 60px 20px 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 10px 0 5px;
+            font-size: 36px;
+        }
+
+        .subtitle {
+            color: #a8b2d1;
+            font-size: 16px;
+        }
+
+        /* ===== PROFILE IMAGE (PROFESSIONAL FIX) ===== */
+        .profile-img {
+            width: 170px;
+            height: 170px;
+
+            border-radius: 50%;
+
+            object-fit: cover;
+
+            /* 👇 ensures hair + face visible */
+            object-position: center 20%;
+
+            display: block;
+            margin: 0 auto 20px;
+
+            border: 5px solid white;
+
+            box-shadow: 
+                0 0 0 5px #64ffda,
+                0 12px 30px rgba(0,0,0,0.25);
+        }
+
+        /* ===== NAV ===== */
+        nav {
+            margin-top: 20px;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #64ffda;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: white;
+            border-bottom: 2px solid #64ffda;
+        }
+
+        /* ===== CARD ===== */
+        .card {
+            background: white;
+            margin: 30px auto;
+            padding: 25px;
+            width: 80%;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            color: #0a192f;
+            border-left: 5px solid #64ffda;
+            padding-left: 10px;
+        }
+
+        /* ===== TEXT ===== */
+        .small {
+            font-size: 12px;
+            color: #6b7280;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin: 6px 0;
+        }
+
+        /* ===== LINKS ===== */
+        a {
+            color: #0a192f;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #0ea5a4;
+        }
+
+        #contact a {
+            color: #0ea5a4;
+            font-weight: 600;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #0a192f;
+            color: white;
+            margin-top: 30px;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .card {
+                width: 90%;
+            }
+
+            header h1 {
+                font-size: 26px;
+            }
+
+            .profile-img {
+                width: 140px;
+                height: 140px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+
+        <!-- ✅ PROFILE IMAGE -->
+        <!-- Make sure file name = profile.jpg -->
+        <img src="profile.jpg" alt="Profile Photo" class="profile-img">
+
+        <h1>Rishabh Jaiswal</h1>
+        <p class="subtitle">BBA (Digital Business & Entrepreneurship) Student</p>
+
+        <nav>
+            <a href="#about">Home</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="card">
+        <h2>About Me</h2>
+        <p>
+            Aspiring business leader with a strong interest in entrepreneurship and digital innovation. 
+            Focused on building impactful solutions and developing expertise in modern business strategy.
+        </p>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section id="education" class="card">
+        <h2>Education</h2>
+
+        <div>
+            <h3>BBA (Digital Business & Entrepreneurship)</h3>
+            <p>IIM Bangalore</p>
+        </div>
+
+        <div>
+            <h3>Dual Degree BBA</h3>
+            <p>Shri Ram Murti Smarak IBS, Lucknow</p>
+            <p class="small">(Affiliated to Dr. A.P.J Abdul Kalam Technical University)</p>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="card">
+        <h2>Skills</h2>
+
+        <h3>Technical Skills</h3>
+        <ul>
+            <li>HTML & CSS (Basics)</li>
+            <li>Canva & Design Tools</li>
+            <li>Business Strategy</li>
+            <li>Video Editing</li>
+            <li>MS Excel</li>
+        </ul>
+
+        <h3>Soft Skills</h3>
+        <ul>
+            <li>Teamwork</li>
+            <li>Adaptability</li>
+            <li>Problem Solving</li>
+            <li>Time Management</li>
+        </ul>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="card">
+        <h2>Contact</h2>
+
+        <p>Email: <a href="mailto:jaiswalrishabh4546@gmail.com">jaiswalrishabh4546@gmail.com</a></p>
+
+        <p>GitHub: 
+            <a href="https://github.com/Rishabhhh-byte" target="_blank">
+                github.com/Rishabhhh-byte
+            </a>
+        </p>
+
+        <p>LinkedIn: 
+            <a href="https://www.linkedin.com/in/rishabh-jaiswal-80897b282" target="_blank">
+                linkedin.com/in/rishabh-jaiswal
+            </a>
+        </p>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>© 2026 Rishabh Jaiswal</p>
+    </footer>
+
+</body>
+</html> 
